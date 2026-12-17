@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="960" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2f9fe"/><stop offset="55%" stop-color="#ffffff"/><stop offset="100%" stop-color="#fff4f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="520" rx="20" fill="url(#g)"/>
+  <rect x="28" y="26" width="904" height="468" rx="16" fill="#ffffff" stroke="#d1e5f3" stroke-width="1.5"/>
+  <rect x="28" y="26" width="904" height="46" rx="16" fill="#f5fafe"/>
+  <circle cx="56" cy="49" r="6" fill="#ed93b7"/><circle cx="76" cy="49" r="6" fill="#8ec6e8"/><circle cx="96" cy="49" r="6" fill="#cde5f5"/>
+  <text x="122" y="54" fill="#317ba9" font-family="monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">ONLINE BANKING APP · CUSTOMER DASHBOARD</text>
+  <text x="56" y="114" fill="#17344a" font-family="sans-serif" font-size="22" font-weight="800">客户网银端：账户总览、资产分布与快捷服务</text>
+  <rect x="56" y="142" width="408" height="318" rx="14" fill="#f7fbfe" stroke="#d5e8f5" stroke-width="1.5"/>
+  <text x="78" y="176" fill="#317ba9" font-family="sans-serif" font-size="15" font-weight="800">C 端核心页面设计</text>
+  <text x="78" y="210" fill="#44637a" font-family="sans-serif" font-size="14">• 清晰展示活期/定期余额与近月收支趋势</text><text x="78" y="244" fill="#44637a" font-family="sans-serif" font-size="14">• 交易明细支持按时间、类别与金额检索</text><text x="78" y="278" fill="#44637a" font-family="sans-serif" font-size="14">• 面向普通客户的低认知负担金融级排版</text><text x="78" y="312" fill="#44637a" font-family="sans-serif" font-size="14">• 响应式适配桌面端与移动端浏览器</text>
+  <rect x="496" y="142" width="408" height="318" rx="14" fill="#fff8fb" stroke="#f0d1e0" stroke-width="1.5"/>
+  <text x="518" y="176" fill="#e074a3" font-family="sans-serif" font-size="15" font-weight="800">安全与会话保护</text>
+  <text x="518" y="210" fill="#44637a" font-family="sans-serif" font-size="14">• 多因素登录校验与敏感信息掩码展示</text><text x="518" y="244" fill="#44637a" font-family="sans-serif" font-size="14">• 会话超时自动锁定与异地登录提醒</text><text x="518" y="278" fill="#44637a" font-family="sans-serif" font-size="14">• 关键操作二次确认与防重复提交令牌</text><text x="518" y="312" fill="#44637a" font-family="sans-serif" font-size="14">• 前后端统一参数校验与加密传输</text>
+  <text x="56" y="482" fill="#8ca6b8" font-family="sans-serif" font-size="11.5">示例占位图 · 后续将真实界面截图放入 public/projects/ 并替换对应图片路径即可</text>
+</svg>

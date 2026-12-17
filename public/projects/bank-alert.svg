@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="960" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2f9fe"/><stop offset="55%" stop-color="#ffffff"/><stop offset="100%" stop-color="#fff4f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="520" rx="20" fill="url(#g)"/>
+  <rect x="28" y="26" width="904" height="468" rx="16" fill="#ffffff" stroke="#d1e5f3" stroke-width="1.5"/>
+  <rect x="28" y="26" width="904" height="46" rx="16" fill="#f5fafe"/>
+  <circle cx="56" cy="49" r="6" fill="#ed93b7"/><circle cx="76" cy="49" r="6" fill="#8ec6e8"/><circle cx="96" cy="49" r="6" fill="#cde5f5"/>
+  <text x="122" y="54" fill="#317ba9" font-family="monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">BANK RISK PLATFORM · ANOMALY ALERT QUEUE</text>
+  <text x="56" y="114" fill="#17344a" font-family="sans-serif" font-size="22" font-weight="800">银行风控后台：高风险交易预警列表与详情工作台</text>
+  <rect x="56" y="142" width="408" height="318" rx="14" fill="#f7fbfe" stroke="#d5e8f5" stroke-width="1.5"/>
+  <text x="78" y="176" fill="#317ba9" font-family="sans-serif" font-size="15" font-weight="800">实时风险监控视图</text>
+  <text x="78" y="210" fill="#44637a" font-family="sans-serif" font-size="14">• 按风险等级（高/中/低）与规则标签筛选</text><text x="78" y="244" fill="#44637a" font-family="sans-serif" font-size="14">• 展示交易金额、对手方、设备与地域异常</text><text x="78" y="278" fill="#44637a" font-family="sans-serif" font-size="14">• 与客户网银端实时同步可疑转账事件</text><text x="78" y="312" fill="#44637a" font-family="sans-serif" font-size="14">• 支持一键指派内嵌 Agent 启动深度调查</text>
+  <rect x="496" y="142" width="408" height="318" rx="14" fill="#fff8fb" stroke="#f0d1e0" stroke-width="1.5"/>
+  <text x="518" y="176" fill="#e074a3" font-family="sans-serif" font-size="15" font-weight="800">风控规则与上下文聚合</text>
+  <text x="518" y="210" fill="#44637a" font-family="sans-serif" font-size="14">• 自动关联近 30 天历史流水与收款人画像</text><text x="518" y="244" fill="#44637a" font-family="sans-serif" font-size="14">• 识别高频拆分转账、异地登录、异常设备</text><text x="518" y="278" fill="#44637a" font-family="sans-serif" font-size="14">• 结构化展示交易关系图谱与时间线</text><text x="518" y="312" fill="#44637a" font-family="sans-serif" font-size="14">• 留痕记录满足金融合规审计要求</text>
+  <text x="56" y="482" fill="#8ca6b8" font-family="sans-serif" font-size="11.5">示例占位图 · 后续将真实界面截图放入 public/projects/ 并替换对应图片路径即可</text>
+</svg>
